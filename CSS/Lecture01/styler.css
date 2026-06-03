@@ -1,0 +1,97 @@
+/* ELEMENT or TAG SELECTOR */
+
+/* h1{ 
+    background-color: pink;
+    font-size: 20px;
+}
+
+ul{
+    background-color: aqua;
+}
+
+h2{
+    background-color: lightblue;
+} */
+
+/* ID BASE SELECTOR or BASED SELECTION*/
+
+/* #first{
+    background-color: beige;
+}
+
+#second{
+    background-color: chartreuse;
+} */
+
+/* CLASS BASED SELECTOR */
+
+/* .third{
+    background-color: darkgrey;
+}
+
+.fourth{
+    background-color: aquamarine;
+} */
+
+/* GROUP BASE SELECTOR */
+
+/* h1 , .fourth , #first{
+    background-color: rgb(12, 231, 231);
+} */
+
+/* CSS colors */
+
+/* li{
+    background-color: rgb(196, 163, 121);
+} */
+
+h1{
+    background-color: rgba(25, 87, 66, 0.636);
+}
+
+
+h2{
+    background-color: hsl(110,73%,21%);
+}
+
+li{
+    background-color: #4d675c;
+}
+
+
+/* FONT */
+
+h1{
+    font-size: 40px;
+}
+
+ul{
+    font-size: 2em;
+}
+
+/* li{
+    font-size: 1em;
+} */
+
+/* ROOT IS html */
+
+html{
+    font-size: 30px;
+}
+
+/* h2{
+    font-size: 2rem;
+} */
+
+h2{
+    font-size:  2vw;
+    font-family: "Playwrite GB S Guides", cursive;
+  font-weight: 400;
+  font-style: italic;
+}
+
+li{
+    /* font-size: 5vh; */
+    font-size: 50%;
+}
+
