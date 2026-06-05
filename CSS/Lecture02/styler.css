@@ -1,0 +1,49 @@
+/* span{
+    color: aqua;
+} */
+
+/* *{
+    margin: 0px;
+    padding: 0px;
+} */
+
+h1{
+    background-color: aquamarine;
+    height: 300px;
+    width: 300px;
+    border: 10px solid orange;
+    padding: 20px;
+    box-sizing: content-box;
+    /* padding: 40px;
+    margin: 50px; */
+    /* display: inline; */
+    /* display: inline-block; */
+}
+
+h2{
+    background-color: chartreuse;
+    /* display: inline; */
+    /* display: inline-block; */
+    height: 300px;
+    width: 300px;border: 10px solid orange;
+    padding: 20px;
+    box-sizing: border-box;
+
+}
+
+span{
+    background-color:  pink; 
+    height: 200px;
+    width: 300px;
+    /* padding: 20px;
+    margin: 20px; */
+    margin-bottom: 50px;
+    /* PADDING-TOP and PADDING-BOTTOM NOT APPLIED JUST VISUAL REPRESENTED */
+    /* padding-top: 50px;
+    padding-bottom: 50px; */
+    margin-left: 20px;
+    margin-right: 50px;
+    padding-left: 20px;
+    padding-right: 50px ;
+    /* display: block; */
+}
