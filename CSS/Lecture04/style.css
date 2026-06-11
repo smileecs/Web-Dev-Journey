@@ -1,0 +1,44 @@
+.container{
+    background-color: antiquewhite;
+    display: flex;
+    flex-direction: row;
+    /* DEFAULT FLEX DIRECTION IS ROW */
+    height: 400px;
+    justify-content: center;
+    align-items: center;
+    /* flex-wrap: wrap; */
+    gap: 10px;
+}
+
+/* Justify content: main axis ke around kaam krta hai main axis decide kuan krega, apka flex direction */
+/* align items work around a cross axis */
+
+.box{
+    width: 100px;
+    height: 100px;
+    /* margin: 5px; */
+}
+
+.first{
+    background-color: orange;
+    flex-basis: 200px;
+    /* flex-grow: 1; */
+}
+
+.second{
+    background-color: green;
+    flex-shrink: 4;
+    /* flex-basis: 300px; */
+    /* flex-basis: main axis ke around shape ke size ko increase kr dega */
+    /* flex-grow: 2; */
+}
+
+.third{
+    background-color: red;
+    align-self: flex-start;
+    /* flex-grow: 3; */
+}
+
+.fourth{
+    background-color: blueviolet;
+}
