@@ -1,0 +1,20 @@
+body{
+    /* background-color: black; */
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    height: 200px;
+    width: 200px;
+    background-color: aqua;
+    /* box-shadow: 10px 10px blue;  Offset of x and Offset of y and BLURRY Radius and SPREAD RADIUS*/
+    /* box-shadow: -10px -10px blue; */
+    /* box-shadow:  10px 20px 10px 20px blue; */
+    /* box-shadow: inset 10px 10px blue; */
+    /* border-radius: 50%;
+    box-shadow: 0px 0px 10px 10px red; */
+    overflow: scroll;
+}

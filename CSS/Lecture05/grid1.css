@@ -1,0 +1,41 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    color: white;
+    font-size: 30px;
+}
+
+body{
+    background-color: black;
+}
+
+.container{
+    display: grid;
+    /* grid-template-rows: 200px 200px;
+    grid-template-columns: 200px 200px;  OVERFLOW */
+
+    grid-template-rows: 1fr 1fr;
+    grid-template-columns: 1fr 1fr;
+    background-color: aqua;
+    gap: 10px;
+    /* padding: 10px; */
+    height: 400px;
+    width: 400px;
+} 
+
+.first{
+    background-color: orange;
+}
+
+.second{
+    background-color: purple;
+}
+
+.third{
+    background-color: blue;
+}
+
+.fourth{
+    background-color: green;
+}

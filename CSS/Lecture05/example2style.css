@@ -1,0 +1,71 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: black;
+}
+
+.container{
+    display: grid;
+    height: 400px;
+    width: 400px;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    padding: 10px;
+    gap: 5px;
+}
+
+
+
+.first{
+    grid-row-start: 1;
+    grid-row-end: 4;
+    background-color: green;
+}
+
+.second{
+    grid-column-start: 2;
+    grid-column-end: 4;
+    background-color: green;
+}
+
+.third{
+    grid-column-start: 4;
+    grid-column-end: 5;
+    background-color: red;
+}
+
+.fourth{
+    grid-column-start: 2;
+    grid-column-end: 3;
+    background-color: yellow;
+}
+
+.fifth{
+    grid-column-start: 3;
+    grid-column-end: 4;
+    background-color: red;
+}
+
+.sixth{
+    grid-column-start: 2;
+    grid-column-end: 3;
+    background-color: red;
+}
+
+.seventh{
+    grid-column-start: 3;
+    grid-column-end: 4;
+    background-color: yellow;
+}
+
+.eight{
+    grid-row-start: 2;
+    grid-row-end: 4;
+    grid-column-start: 4;
+    grid-column-end: 5;
+    background-color: green;
+}
