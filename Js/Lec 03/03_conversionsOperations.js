@@ -76,3 +76,4 @@ console.log(typeof stringNumber);
 
 // null => "null"
 // undefined => "undefined"
+// null => "null"
