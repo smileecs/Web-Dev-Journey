@@ -78,3 +78,4 @@ console.log(typeof stringNumber);
 // undefined => "undefined"
 // null => "null"
 // 123 => "123"
+// true => "true"
